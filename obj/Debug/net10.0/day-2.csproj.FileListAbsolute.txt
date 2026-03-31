@@ -1,0 +1,14 @@
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\bin\Debug\net10.0\day-2.exe
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\bin\Debug\net10.0\day-2.deps.json
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\bin\Debug\net10.0\day-2.runtimeconfig.json
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\bin\Debug\net10.0\day-2.dll
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\bin\Debug\net10.0\day-2.pdb
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\obj\Debug\net10.0\day-2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\obj\Debug\net10.0\day-2.AssemblyInfoInputs.cache
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\obj\Debug\net10.0\day-2.AssemblyInfo.cs
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\obj\Debug\net10.0\day-2.csproj.CoreCompileInputs.cache
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\obj\Debug\net10.0\day-2.dll
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\obj\Debug\net10.0\refint\day-2.dll
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\obj\Debug\net10.0\day-2.pdb
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\obj\Debug\net10.0\day-2.genruntimeconfig.cache
+C:\Users\murod\Desktop\c#-2\1-month\week-4\day-2\obj\Debug\net10.0\ref\day-2.dll
